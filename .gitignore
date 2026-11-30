@@ -1,4 +1,13 @@
+# C/C++ 및 CMake 빌드 산출물
 build/
+*.o
+*.out
+
+# Python 가상환경 및 캐시
 .venv/
 __pycache__/
 *.pyc
+
+# 편집기 임시 파일
+.vscode/
+*.swp
