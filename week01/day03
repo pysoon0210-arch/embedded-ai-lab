@@ -1,0 +1,8 @@
+PyTorch 기초 및 텐서 연산
+3대 핵심 속성: Shape(모델 입력 차원 규격), Dtype(float16·int8 경량화로 RAM·연산량 절감), Device(cpu·cuda 연산 장치 일치).
+
+HWC vs NCHW 레이아웃: 카메라·OpenCV는 픽셀 교차 저장 HWC(R,G,B...), PyTorch 모델은 채널별 연속 저장 NCHW(R...R, G...G, B...B)로 캐시·벡터화 최적화.
+
+전처리 파이프라인: permute(2, 0, 1)(CHW 변환) → unsqueeze(0)(배치 N=1 추가) → .to(float32) / 255.0(0~1 스케일링) → (x - mean) / std(브로드캐스팅 표준화).
+
+Stride & .contiguous(): permute()는 데이터 복사 없이 스트라이드(간격)만 바꿔 비연속 상태가 되므로, view() 연산이나 C++/ONNX 전달 전 .contiguous()로 연속 메모리 정렬 필수.
