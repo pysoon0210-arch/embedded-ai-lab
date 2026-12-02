@@ -1,0 +1,9 @@
+이동 시멘틱 MOVE semantics
+소멸할 객체는 복사하지않고 소유권만 넘겨줌 , 불필요한 heap할당,추론지연시간 줄여주는 최적화기법
+
+Ivalue / Rvalue 
+  int a=5;
+a는 스택에 남아있는 Ivalue ,  5는 곧 사라지는 Rvalue
+  && Rvalue
+  std::move 복사없이 이동 
+  c++17이상에선 rvalue 객체 반환시 , 보증된 복사 생략 
