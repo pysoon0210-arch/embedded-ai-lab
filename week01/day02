@@ -1,0 +1,9 @@
+동시성 및 스레드관리
+추론,센서입력,통신 동시에 하기위해 멀티쓰레딩
+
+std::thread 
+join detatch 없을시 std::terminate 
+외부로넘길땐 std::ref 사용
+
+std::lock_guard 
+mutex스코프끝날때 자동 소멸시켜 안전하게 사용가능
