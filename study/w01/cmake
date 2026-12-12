@@ -13,6 +13,7 @@ target_compile_options(frame_cli PRIVATE -Wall -Wextra -Wpedantic)        # 7) �
 
 public 나랑 나를 링크하는애들에게 적용
 private 나만 적용 
+interface cpp파일없이 전파할때 
 
 헤더경로등록 (추후 링크시 경로전달) , C++버전선택 경고옵션 
 실행파일에 링크해서 실행파일용 경고옵션추가 흐름
