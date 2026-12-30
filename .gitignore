@@ -1,0 +1,117 @@
+# =============================================================================
+# embedded-ai-lab .gitignore
+# C++17 / Modern CMake / Sanitizers / Edge AI (ONNX, TensorRT, DXNN) / STM32
+# =============================================================================
+
+# 1. CMake & C/C++ Build Artifacts
+build/
+build-*/
+out/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Makefile
+*.ninja
+.ninja_deps
+.ninja_log
+compile_commands.json
+CMakeUserPresets.json
+
+# Compiled binaries & libraries
+*.o
+*.obj
+*.a
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.app
+
+# 2. STM32CubeIDE / Embedded MCU Firmware Outputs
+firmware/**/Debug/
+firmware/**/Release/
+*.elf
+*.hex
+*.srec
+*.map
+*.list
+*.su
+*.cyclo
+*.d
+*.launch
+.mxproject
+
+# 3. Python Virtual Environments, Test & Cache
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+
+# 4. AI Models, Serialized Engines, Raw Tensors & Datasets (NEVER COMMIT)
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.onnx.data
+*.engine
+*.plan
+*.trt
+*.dxnn
+*.calib
+calibration.cache
+datasets/
+data/raw/
+data/calib/
+data/val/
+data/train/
+*.mp4
+*.avi
+*.mkv
+*.bag
+*.mcap
+
+# 5. Profiling, Sanitizers, Soak Test Logs & Crash Dumps
+*.nsys-rep
+*.qdrep
+*.qdstrm
+*.sqlite
+perf.data
+perf.data.*
+vgcore.*
+# Crash dumps (un-ignore source directories named core/ such as include/core/, src/core/)
+core
+!core/
+core.*
+*.core
+asan.log*
+tsan.log*
+ubsan.log*
+lsan.log*
+logs/
+*.log
+tegrastats*.txt
+
+# 6. OS, Editor & Local Temporary Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.env
+.env.*
